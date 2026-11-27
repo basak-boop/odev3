@@ -1,0 +1,65 @@
+Q1: 50 TL'den pahalı ürünler nelerdir, en pahalıdan en ucuza?
+
+"Club Sandviç"	90.00
+"Cheesecake"	85.00
+"Tost"	70.00
+"Latte"	60.00
+
+
+
+-- Q2: YBS bölümündeki müşteriler kimlerdir, alfabetik sırayla?
+"Ayşe Demir"
+"Elif Yıldız"
+"Emre Şahin"
+"Mehmet Kaya"
+
+
+
+-- Q3: Her siparişin numarası, tarihi ve müşterinin adı nedir?
+1	"2026-11-02"	"Ayşe Demir"
+2	"2026-11-02"	"Mehmet Kaya"
+3	"2026-11-03"	"Ayşe Demir"
+4	"2026-11-04"	"Elif Yıldız"
+5	"2026-11-05"	"Can Arslan"
+6	"2026-11-05"	"Zeynep Aksoy"
+7	"2026-11-09"	"Ayşe Demir"
+8	"2026-11-10"	"Burak Çelik"
+9	"2026-11-11"	"Mehmet Kaya"
+10	"2026-11-12"	"Selin Öztürk"
+11	"2026-11-16"	"Elif Yıldız"
+12	"2026-11-17"	"Zeynep Aksoy"
+
+
+
+-- Q4: Her sipariş kalemindeki ürün adı ve miktarı nedir?
+1	"Cheesecake"	1
+1	"Latte"	        1
+2	"Çay"   	2
+2	"Tost"  	1
+3	"Buzlu Çay"	1
+3	"Türk Kahvesi"	1
+4	"Club Sandviç"	1
+4	"Limonata"	1
+5	"Çay"	        1
+5	"Cheesecake"	2
+
+
+
+
+-- Q5: Her müşterinin kaç siparişi var, müşteri adıyla birlikte?
+"Ayşe Demir"	3
+"Mehmet Kaya"	2
+"Elif Yıldız"	2
+"Zeynep Aksoy"	2
+"Burak Çelik"	1
+"Selin Öztürk"	1
+"Can Arslan"	1
+
+
+
+
+-- Q6: Kategoriye göre ortalama ürün fiyatı nedir?
+"Tatlı"	85.00
+"Sandviç"	80.00
+"Sıcak İçecek"	38.33
+"Soğuk İçecek"	35.00
