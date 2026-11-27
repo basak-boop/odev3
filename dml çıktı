@@ -1,0 +1,24 @@
+BAŞLANGIÇTA;
+
+
+1	"Çay"	20.00
+2	"Türk Kahvesi"	35.00
+3	"Latte"	60.00
+
+
+
+
+GÜNCELLENMİŞ;
+
+1	"Çay"	25.00
+2	"Türk Kahvesi"	40.00
+3	"Latte"	65.00
+
+
+
+
+ROLLBACK;
+
+1	"Çay"	20.00
+2	"Türk Kahvesi"	35.00
+3	"Latte"	60.00
